@@ -1,2 +1,2 @@
-# Curso-Video
+# Curso em Vídeo
 Curso Git e GitHub
